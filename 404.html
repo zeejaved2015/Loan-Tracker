@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Loan Tracker</title>
+<script>
+// Any other old address (video guides, index.html?..., old files) goes to the same file on the new address.
+(function () {
+  var NEW = 'https://loan-tracker-9hw.pages.dev/';
+  var rest = location.pathname.replace(/^\/Loan-Tracker\/?/i, '');
+  var q = location.search || '', t = '';
+  if (!/[?&]t=/.test(q)) { try { t = localStorage.getItem('lt_token') || ''; } catch (e) {} if (t && (!rest || /index\.html$/.test(rest))) q = '?t=' + encodeURIComponent(t); }
+  var to = NEW + rest + q;
+  window.__ltTarget = to;
+  location.replace(to);
+})();
+</script>
+</head>
+<body style="font-family:Arial,Helvetica,sans-serif;text-align:center;padding:56px 18px;color:#1f2937">
+<p>Loan Tracker has moved. Opening…</p>
+<p><a id="go" href="https://loan-tracker-9hw.pages.dev/" style="color:#0f766e;font-weight:bold">Tap here if it does not open</a></p>
+<script>try { document.getElementById('go').href = window.__ltTarget; } catch (e) {}</script>
+</body>
+</html>
